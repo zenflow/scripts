@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "ponytail": {
+      "commit": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
+      "computedHash": "56d72677aca02689ac89bd48734e8c19b40ab86716d1257eaf5f1238b43cda6b",
+      "skillPath": "skills/ponytail/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github"
+    },
+    "spec-as-source-development": {
+      "commit": "45e7e2979936a15272b353930e4baf4b580ba469",
+      "computedHash": "855df245a18314853719d2ccada10bfb9aaba71365c8572285f054b9ad676739",
+      "skillPath": "skills/spec-as-source-development/SKILL.md",
+      "source": "zenflow/spec-as-source-development",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

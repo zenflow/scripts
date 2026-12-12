@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+name="${1:-}"
+if [ -z "$name" ]; then read -rp "Project name: " name < /dev/tty; fi
+[ -n "$name" ] || { echo "Project name is required." >&2; exit 1; }
+[ ! -e "$name" ] || { echo "'$name' already exists." >&2; exit 1; }
+
+mkdir "$name" && cd "$name"
+git init
+
+npx -y skills add zenflow/spec-as-source-development --skill spec-as-source-development -y
+npx -y skills add DietrichGebert/ponytail --skill ponytail -y
+
+curl -fsSL https://raw.githubusercontent.com/zenflow/spec-as-source-development/main/examples/AGENTS.md -o AGENTS.md
+
+cat > README.md <<EOF
+# $name
+
+<insert project description here>
+
+## Features
+
+- 
+EOF
+
+code .
