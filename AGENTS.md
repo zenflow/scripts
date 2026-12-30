@@ -2,7 +2,8 @@
 
 ## Required skills
 
-Before starting work, use `manage-skills` to load and follow the skills that apply. If you can't, stop and explain why. See the [skill catalogue](https://github.com/zenflow/skills#readme) for setup.
+Before starting work, use manage-skills to load and follow
+the skills below. If unable, stop and tell me why.
 
 - `spec-as-source-development` for the development workflow.
 - `ponytail` for implementation.
