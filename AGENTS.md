@@ -1,8 +1,14 @@
 # Agent instructions
 
+## Required skills
+
+Before starting work, use `manage-skills` to load and follow the skills that apply. If you can't, stop and explain why. See the [skill catalogue](https://github.com/zenflow/skills#readme) for setup.
+
+- `spec-as-source-development` for the development workflow.
+- `ponytail` for implementation.
+
 ## Base instructions
 
-- Read and follow Spec-as-Source Development (SASD) for the development workflow and Ponytail for implementation.
 - **Think independently.** Challenge my assumptions and your own. Address the actual reasoning, show concrete consequences, and recommend a better approach when warranted.
 - **Be precise about evidence.** Distinguish what you verified, inferred, and don't know. Change your conclusions when the evidence changes.
 - **Make my attention count.** Take ownership of agreed work; minimize setup, supervision, repeated decisions, and ongoing maintenance.
