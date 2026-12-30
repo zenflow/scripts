@@ -5,8 +5,8 @@
 Before starting work, use manage-skills to load and follow
 the skills below. If unable, stop and tell me why.
 
-- `ponytail`
-- `spec-as-source-development`
+- `DietrichGebert/ponytail`
+- `zenflow/spec-as-source-development`
 
 ## Base instructions
 
