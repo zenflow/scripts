@@ -5,8 +5,8 @@
 Before starting work, use manage-skills to load and follow
 the skills below. If unable, stop and tell me why.
 
-- `spec-as-source-development` for the development workflow.
-- `ponytail` for implementation.
+- `ponytail`
+- `spec-as-source-development`
 
 ## Base instructions
 
